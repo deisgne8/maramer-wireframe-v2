@@ -1,0 +1,107 @@
+# Maramer Website
+
+- Home
+  - Hero and Key CTA
+  - Company Snapshot
+  - Featured Capabilities
+  - Featured Projects
+  - Latest News
+  - Quick Links
+  - Language Switcher EN | AR
+- Capabilities
+  - Superstructure
+    - Buildings
+    - Commercial
+    - Sports Facilities
+    - Steel Structures
+  - Infrastructure
+    - Earthworks
+    - Utilities
+    - Pump and Lift Stations
+    - Substations
+  - Landscape and Green Maramer
+    - Irrigation
+    - Nurseries
+    - Native Plants
+    - Maintenance
+  - Industrial Projects
+    - Pre-engineered Buildings
+    - Plant Erection
+    - Steel Fabrication
+  - Modular and Prefab
+    - Light Gauge Steel
+    - Prefab Offices
+    - Camps
+- Projects
+  - Projects Listing
+    - Search and Filters
+    - Sort Options
+    - Project Cards
+  - Project Detail Template
+    - Overview
+    - Client
+    - Location
+    - Dates and Status
+    - Scope
+    - Gallery
+    - Related Projects
+  - Categories
+    - Superstructure
+    - Infrastructure
+    - Landscape
+    - Industrial
+    - Modular and Prefab
+- Sustainability
+  - Green Maramer
+  - Saudi Green Initiative
+  - Quality
+  - Health and Safety
+  - Environmental Management
+- About
+  - Company Overview
+    - Vision
+    - Mission
+    - Core Values
+  - History and Milestones
+  - Leadership and Organization
+  - Geographic Presence
+    - Riyadh
+    - Dammam
+    - Jeddah
+    - Tabuk
+  - Group Companies
+  - Certifications and Accreditations
+  - Clients and Partners
+  - Downloads
+- Media and Insights
+  - Gallery
+  - News and Updates
+    - Phase 2
+- Careers
+  - Life at Maramer
+  - Open Positions
+  - Job Details
+  - Apply
+- Contact and Utility
+  - Request a Quote
+  - Tender and Procurement
+  - General Enquiries
+  - Office Locations
+  - Privacy Notice
+  - Terms of Use
+  - Cookie Notice
+  - Accessibility
+  - HTML Sitemap
+- Arabic Website
+  - Mirrors English Pages
+  - Equivalent Page Switching
+  - Arabic Metadata
+  - Arabic Forms
+- Admin Panel CMS
+  - Multilingual Content
+  - Project Management
+  - Careers Management
+  - Media Library
+  - SEO Management
+  - Analytics
+  - User Roles and Approval Workflow
