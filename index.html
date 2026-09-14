@@ -3,60 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Maramer is a multidisciplinary Saudi delivery partner for complex building, infrastructure, landscape, industrial and modular projects across the Kingdom.">
-  <meta name="theme-color" content="#071116">
-  <meta property="og:title" content="Maramer | Integrated construction. Enduring impact.">
-  <meta property="og:description" content="Nearly four decades of multidisciplinary project delivery across Saudi Arabia.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/projects/neom.webp">
-  <title>Maramer | Integrated construction across Saudi Arabia</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 fill=%22%23071116%22/><path d=%22M13 13h38v8H21v30h-8z%22 fill=%22%2308b9e5%22/></svg>">
-  <link rel="preload" href="assets/projects/neom.webp" as="image" type="image/webp">
+  <meta name="description" content="Interactive HTML wireframe for the Maramer website information architecture.">
+  <title>Maramer Website — Interactive Wireframe</title>
   <link rel="stylesheet" href="styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Maramer Contracting Co.","url":"https://www.maramer.sa/","foundingDate":"1988","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"contactPoint":{"@type":"ContactPoint","telephone":"+966-11-491-0999","contactType":"customer service"}}</script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
+
   <div class="device-frame" id="device-frame">
-    <header class="site-header" id="site-header">
-      <div class="primary-nav">
-        <button class="brand" data-page="home" aria-label="Maramer home">
-          <img class="brand-logo logo-light" src="assets/maramer-footer-logo.png" alt="Maramer">
-          <img class="brand-logo logo-dark" src="assets/maramer-logo.png" alt="">
-        </button>
-        <nav class="site-links" id="site-links" aria-label="Primary navigation">
-          <div class="mobile-nav-meta"><span>Navigate</span><button class="menu-close" type="button" aria-label="Close menu">Close</button></div>
-          <div class="nav-item"><button data-page="about">About</button></div>
-          <div class="nav-item"><button data-page="capabilities">Capabilities</button></div>
-          <div class="nav-item"><button data-page="green-maramer">Green Maramer</button></div>
-          <div class="nav-item"><button data-page="projects">Projects</button></div>
-          <div class="nav-item"><button data-page="sustainability">Sustainability</button></div>
-          <div class="nav-item"><button data-page="media">Media &amp; Insights</button></div>
-          <div class="nav-item"><button data-page="careers">Careers</button></div>
-          <div class="mobile-nav-footer"><span>Riyadh · Dammam · Jeddah · Tabuk</span><a href="mailto:info@maramer.sa">info@maramer.sa</a></div>
-        </nav>
-        <button class="text-button language-toggle" id="language-toggle" aria-label="Switch language">العربية</button>
-        <button class="button header-cta" data-page="request-quote">Request a quote</button>
-        <button class="mobile-menu" id="mobile-menu" aria-label="Open site menu" aria-expanded="false" aria-controls="site-links"><span></span><span></span></button>
-      </div>
-    </header>
+        <header class="site-header">
+          <div class="utility-bar">
+            <span>Riyadh · Dammam · Jeddah · Tabuk</span>
+            <div><a href="#contact" data-page="contact">Contact</a><a href="#careers" data-page="careers">Careers</a><button class="text-button" id="language-toggle" title="Switch to the mirrored Arabic version of this page" aria-label="Switch to the mirrored Arabic version of this page">العربية</button></div>
+          </div>
+          <div class="primary-nav">
+            <button class="brand" data-page="home" aria-label="Maramer home">
+              <img class="brand-logo" src="assets/maramer-logo.png" alt="Maramer">
+            </button>
+            <button class="mobile-menu" id="mobile-menu" aria-label="Toggle site menu" aria-expanded="false">Menu</button>
+            <nav class="site-links" id="site-links" aria-label="Primary navigation">
+              <div class="nav-item"><button data-page="about">About</button><div class="nav-dropdown"><button data-page="company-overview">Company overview</button><button data-page="vision-values">Vision, mission & values</button><button data-page="history">History & milestones</button><button data-page="leadership">Leadership</button><button data-page="presence">Geographic presence</button><button data-page="certifications">Certifications & downloads</button></div></div>
+              <div class="nav-item"><button data-page="capabilities">Capabilities</button><div class="nav-dropdown"><button data-page="superstructure">Superstructure</button><button data-page="infrastructure">Infrastructure</button><button data-page="landscape">Landscape</button><button data-page="industrial">Industrial projects</button><button data-page="modular-prefab">Modular & prefab</button></div></div>
+              <div class="nav-item"><button data-page="green-maramer">Green Maramer</button><div class="nav-dropdown"><button data-page="green-maramer">Overview</button><button data-page="landscape-projects">Landscape projects</button><button data-page="nurseries">Nurseries & native plants</button><button data-page="irrigation">Irrigation systems</button><button data-page="landscape-maintenance">Maintenance</button><button data-page="landscape-consultancy">Consultancy & supervision</button></div></div>
+              <div class="nav-item"><button data-page="projects">Projects</button><div class="nav-dropdown"><button data-page="projects">All projects</button><button data-page="project-detail">Featured project</button><button data-page="ongoing-projects">Ongoing projects</button><button data-page="completed-projects">Completed projects</button></div></div>
+              <div class="nav-item"><button data-page="sustainability">Sustainability</button><div class="nav-dropdown"><button data-page="saudi-green-initiative">Saudi Green Initiative</button><button data-page="quality">Quality</button><button data-page="health-safety">Health & safety</button><button data-page="environment">Environmental management</button></div></div>
+              <div class="nav-item"><button data-page="media">Media & Insights</button><div class="nav-dropdown"><button data-page="news">News & updates</button><button data-page="article">Article detail</button><button data-page="gallery">Gallery</button><button data-page="media-resources">Media resources</button></div></div>
+              <div class="nav-item"><button data-page="careers">Careers</button><div class="nav-dropdown"><button data-page="life-at-maramer">Life at Maramer</button><button data-page="open-positions">Open positions</button><button data-page="job-detail">Job detail</button><button data-page="apply">Apply</button></div></div>
+            </nav>
+            <button class="button header-cta" data-page="request-quote">Request a quote</button>
+          </div>
+        </header>
 
-    <main id="main-content" tabindex="-1"></main>
+        <main id="main-content" tabindex="-1">
+          <section class="hero">
+            <div class="hero-copy"><span class="eyebrow">Building Saudi Arabia's future</span><h1>Integrated construction. Enduring impact.</h1><p>Maramer delivers complex building, infrastructure, landscape, industrial and modular projects across the Kingdom.</p><div class="actions"><button class="button">Explore projects</button><button class="button button-outline">Our capabilities</button></div></div>
+            <div class="media-placeholder"><span>Hero project image / campaign video</span></div>
+          </section>
+          <section class="section compact"><div class="stats"><div class="stat"><strong>1988</strong><span>Established</span></div><div class="stat"><strong>2,500+</strong><span>Workforce</span></div><div class="stat"><strong>150+</strong><span>Engineers</span></div><div class="stat"><strong>3,000+</strong><span>Equipment</span></div></div></section>
+          <section class="section"><div class="section-head"><div><span class="eyebrow">Capabilities</span><h2>One partner. Multiple disciplines.</h2></div><p>Homepage cards direct visitors into capability landing and detail pages.</p></div>
+            <div class="grid grid-3"><article class="card"><span class="number">01</span><h3>Superstructure</h3><p>Multistory buildings, housing, commercial, sports, hospitality and healthcare.</p></article><article class="card"><span class="number">02</span><h3>Infrastructure</h3><p>Earthworks, underground utilities, pumping facilities, substations and transmission lines.</p></article><article class="card"><span class="number">03</span><h3>Landscape</h3><p>Landscape construction, sports fields, planting and public-realm coordination.</p></article></div>
+          </section>
+          <section class="section"><div class="section-head"><div><span class="eyebrow">Selected work</span><h2>Featured projects</h2></div><p>Project information from the Maramer Company Profile 2026.</p></div>
+            <div class="grid grid-3"><article class="card project-card"><div class="media-placeholder"><span>Project image 1</span></div><div class="card-body"><span class="tag">Superstructure</span><h3>NEOM Base Economy Assets - Shigri</h3><p>Shigri, Saudi Arabia · Completed</p></div></article><article class="card project-card"><div class="media-placeholder"><span>Project image 2</span></div><div class="card-body"><span class="tag">Superstructure</span><h3>NEOM Base Economy Assets - Duba</h3><p>Duba, Saudi Arabia · Completed</p></div></article><article class="card project-card"><div class="media-placeholder"><span>Project image 3</span></div><div class="card-body"><span class="tag">Superstructure</span><h3>NEOM Base Economy Assets - Haql</h3><p>Haql, Saudi Arabia · Completed</p></div></article></div>
+          </section>
+        </main>
 
-    <footer class="site-footer">
-      <div class="footer-kicker">Saudi-built. Kingdom-wide.</div>
-      <div class="footer-grid">
-        <div>
-          <button class="brand brand-footer" data-page="home" aria-label="Maramer home"><img class="brand-logo footer-logo" src="assets/maramer-footer-logo.png" alt=""></button>
-          <p>Integrated construction and infrastructure delivery across Saudi Arabia since 1988.</p>
-        </div>
-        <div><strong>Company</strong><a href="#about" data-page="about">About</a><a href="#sustainability" data-page="sustainability">Sustainability</a><a href="#careers" data-page="careers">Careers</a></div>
-        <div><strong>Explore</strong><a href="#capabilities" data-page="capabilities">Capabilities</a><a href="#green-maramer" data-page="green-maramer">Green Maramer</a><a href="#projects" data-page="projects">Projects</a><a href="#media" data-page="media">Media &amp; Insights</a></div>
-        <div><strong>Contact</strong><span>PO Box 57644, Riyadh 11584</span><a href="tel:+966114910999">+966 11 491 0999</a><a href="mailto:info@maramer.sa">info@maramer.sa</a><button class="footer-lang text-button" id="footer-language-toggle">العربية</button></div>
-      </div>
-      <div class="footer-bottom"><span>© 2026 Maramer Contracting</span><div><a href="#privacy" data-page="privacy">Privacy</a><a href="#terms" data-page="terms">Terms</a><a href="#accessibility" data-page="accessibility">Accessibility</a><a href="#sitemap" data-page="sitemap">Sitemap</a></div></div>
-    </footer>
+        <footer class="site-footer">
+          <div class="footer-grid">
+            <div>
+              <div class="brand brand-footer"><img class="brand-logo footer-logo" src="assets/maramer-footer-logo.png" alt="Maramer"></div>
+              <p>Integrated construction and infrastructure delivery across Saudi Arabia.</p>
+            </div>
+            <div><strong>Company</strong><a href="#about" data-page="about">About</a><a href="#sustainability" data-page="sustainability">Sustainability</a><a href="#careers" data-page="careers">Careers</a></div>
+            <div><strong>Explore</strong><a href="#capabilities" data-page="capabilities">Capabilities</a><a href="#green-maramer" data-page="green-maramer">Green Maramer</a><a href="#projects" data-page="projects">Projects</a><a href="#media" data-page="media">Media & Insights</a></div>
+            <div><strong>Contact</strong><span>PO Box 57644, Riyadh 11584</span><span>+966 11 491 0999</span><span>info@maramer.sa</span></div>
+          </div>
+          <div class="footer-bottom"><span>© 2026 Maramer Contracting</span><div><a href="#privacy" data-page="privacy">Privacy</a><a href="#terms" data-page="terms">Terms</a><a href="#cookies" data-page="cookies">Cookies</a><a href="#accessibility" data-page="accessibility">Accessibility</a><a href="#sitemap" data-page="sitemap">HTML Sitemap</a></div></div>
+        </footer>
   </div>
+
   <script src="app.js"></script>
 </body>
 </html>
