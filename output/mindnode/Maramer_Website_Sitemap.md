@@ -1,107 +1,79 @@
 # Maramer Website
 
 - Home
-  - Hero and Key CTA
-  - Company Snapshot
-  - Featured Capabilities
-  - Featured Projects
-  - Latest News
-  - Quick Links
-  - Language Switcher EN | AR
+  - Hero and primary call to action
+  - Company snapshot
+  - Featured capabilities
+  - Featured projects
+  - Latest content
+  - Quick links
+  - Language switcher EN and AR
+- About
+  - Company overview
+  - Vision mission and values
+  - History and milestones
+  - Leadership and organization
+  - Geographic presence
+  - Group companies
+  - Certifications and accreditations
+  - Clients and partners
+  - Downloads
 - Capabilities
   - Superstructure
-    - Buildings
-    - Commercial
-    - Sports Facilities
-    - Steel Structures
   - Infrastructure
-    - Earthworks
-    - Utilities
-    - Pump and Lift Stations
-    - Substations
-  - Landscape and Green Maramer
-    - Irrigation
-    - Nurseries
-    - Native Plants
-    - Maintenance
-  - Industrial Projects
-    - Pre-engineered Buildings
-    - Plant Erection
-    - Steel Fabrication
-  - Modular and Prefab
-    - Light Gauge Steel
-    - Prefab Offices
-    - Camps
+  - Landscape
+  - Industrial projects
+  - Modular and prefab
+- Green Maramer
+  - Overview
+  - Landscape projects
+  - Irrigation systems
+  - Nurseries
+  - Saudi native plants
+  - Landscape maintenance
+  - Consultancy and supervision
 - Projects
-  - Projects Listing
-    - Search and Filters
-    - Sort Options
-    - Project Cards
-  - Project Detail Template
-    - Overview
-    - Client
-    - Location
-    - Dates and Status
-    - Scope
-    - Gallery
-    - Related Projects
-  - Categories
-    - Superstructure
-    - Infrastructure
-    - Landscape
-    - Industrial
-    - Modular and Prefab
+  - Projects listing
+  - Project detail template
+  - Project category filters
+  - Superstructure projects
+  - Infrastructure projects
+  - Landscape projects
+  - Industrial projects
+  - Modular and prefab projects
+  - Status filters for completed and ongoing work
 - Sustainability
-  - Green Maramer
+  - Sustainability overview
   - Saudi Green Initiative
   - Quality
-  - Health and Safety
-  - Environmental Management
-- About
-  - Company Overview
-    - Vision
-    - Mission
-    - Core Values
-  - History and Milestones
-  - Leadership and Organization
-  - Geographic Presence
-    - Riyadh
-    - Dammam
-    - Jeddah
-    - Tabuk
-  - Group Companies
-  - Certifications and Accreditations
-  - Clients and Partners
-  - Downloads
+  - Health and safety
+  - Environmental management
+  - Cross link to Green Maramer
 - Media and Insights
   - Gallery
   - News and Updates
-    - Phase 2
+  - News article template
+  - Media resources
 - Careers
   - Life at Maramer
-  - Open Positions
-  - Job Details
+  - Open positions
+  - Job detail
   - Apply
-- Contact and Utility
-  - Request a Quote
-  - Tender and Procurement
-  - General Enquiries
-  - Office Locations
-  - Privacy Notice
-  - Terms of Use
-  - Cookie Notice
-  - Accessibility
-  - HTML Sitemap
-- Arabic Website
-  - Mirrors English Pages
-  - Equivalent Page Switching
-  - Arabic Metadata
-  - Arabic Forms
-- Admin Panel CMS
-  - Multilingual Content
-  - Project Management
-  - Careers Management
-  - Media Library
-  - SEO Management
-  - Analytics
-  - User Roles and Approval Workflow
+- Contact and Enquiries
+  - Contact hub
+  - Request a quote
+  - Tender and procurement
+  - General enquiries
+  - Office locations
+- Legal and Utility
+  - Privacy notice
+  - Terms of use
+  - Cookie notice
+  - Accessibility statement
+  - HTML sitemap
+
+## Implementation notes
+
+- Arabic mirrors every approved English page under `/ar/`; it is not a separate navigation branch.
+- Project category filters intentionally reuse the capability taxonomy.
+- CMS and Phase 2 requirements are documented in `Maramer_Website_Technical_Scope_2026.docx`.

@@ -1,134 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
-  <head>
-    <title>Maramer Website</title>
-  </head>
+  <head><title>Maramer Website</title></head>
   <body>
-      <outline text="Home">
-        <outline text="Hero and Key CTA"/>
-        <outline text="Company Snapshot"/>
-        <outline text="Featured Capabilities"/>
-        <outline text="Featured Projects"/>
-        <outline text="Latest News"/>
-        <outline text="Quick Links"/>
-        <outline text="Language Switcher EN | AR"/>
-      </outline>
-      <outline text="Capabilities">
-        <outline text="Superstructure">
-          <outline text="Buildings"/>
-          <outline text="Commercial"/>
-          <outline text="Sports Facilities"/>
-          <outline text="Steel Structures"/>
-        </outline>
-        <outline text="Infrastructure">
-          <outline text="Earthworks"/>
-          <outline text="Utilities"/>
-          <outline text="Pump and Lift Stations"/>
-          <outline text="Substations"/>
-        </outline>
-        <outline text="Landscape and Green Maramer">
-          <outline text="Irrigation"/>
-          <outline text="Nurseries"/>
-          <outline text="Native Plants"/>
-          <outline text="Maintenance"/>
-        </outline>
-        <outline text="Industrial Projects">
-          <outline text="Pre-engineered Buildings"/>
-          <outline text="Plant Erection"/>
-          <outline text="Steel Fabrication"/>
-        </outline>
-        <outline text="Modular and Prefab">
-          <outline text="Light Gauge Steel"/>
-          <outline text="Prefab Offices"/>
-          <outline text="Camps"/>
-        </outline>
-      </outline>
-      <outline text="Projects">
-        <outline text="Projects Listing">
-          <outline text="Search and Filters"/>
-          <outline text="Sort Options"/>
-          <outline text="Project Cards"/>
-        </outline>
-        <outline text="Project Detail Template">
-          <outline text="Overview"/>
-          <outline text="Client"/>
-          <outline text="Location"/>
-          <outline text="Dates and Status"/>
-          <outline text="Scope"/>
-          <outline text="Gallery"/>
-          <outline text="Related Projects"/>
-        </outline>
-        <outline text="Categories">
-          <outline text="Superstructure"/>
-          <outline text="Infrastructure"/>
-          <outline text="Landscape"/>
-          <outline text="Industrial"/>
-          <outline text="Modular and Prefab"/>
-        </outline>
-      </outline>
-      <outline text="Sustainability">
-        <outline text="Green Maramer"/>
-        <outline text="Saudi Green Initiative"/>
-        <outline text="Quality"/>
-        <outline text="Health and Safety"/>
-        <outline text="Environmental Management"/>
-      </outline>
-      <outline text="About">
-        <outline text="Company Overview">
-          <outline text="Vision"/>
-          <outline text="Mission"/>
-          <outline text="Core Values"/>
-        </outline>
-        <outline text="History and Milestones"/>
-        <outline text="Leadership and Organization"/>
-        <outline text="Geographic Presence">
-          <outline text="Riyadh"/>
-          <outline text="Dammam"/>
-          <outline text="Jeddah"/>
-          <outline text="Tabuk"/>
-        </outline>
-        <outline text="Group Companies"/>
-        <outline text="Certifications and Accreditations"/>
-        <outline text="Clients and Partners"/>
-        <outline text="Downloads"/>
-      </outline>
-      <outline text="Media and Insights">
-        <outline text="Gallery"/>
-        <outline text="News and Updates">
-          <outline text="Phase 2"/>
-        </outline>
-      </outline>
-      <outline text="Careers">
-        <outline text="Life at Maramer"/>
-        <outline text="Open Positions"/>
-        <outline text="Job Details"/>
-        <outline text="Apply"/>
-      </outline>
-      <outline text="Contact and Utility">
-        <outline text="Request a Quote"/>
-        <outline text="Tender and Procurement"/>
-        <outline text="General Enquiries"/>
-        <outline text="Office Locations"/>
-        <outline text="Privacy Notice"/>
-        <outline text="Terms of Use"/>
-        <outline text="Cookie Notice"/>
-        <outline text="Accessibility"/>
-        <outline text="HTML Sitemap"/>
-      </outline>
-      <outline text="Arabic Website">
-        <outline text="Mirrors English Pages"/>
-        <outline text="Equivalent Page Switching"/>
-        <outline text="Arabic Metadata"/>
-        <outline text="Arabic Forms"/>
-      </outline>
-      <outline text="Admin Panel CMS">
-        <outline text="Multilingual Content"/>
-        <outline text="Project Management"/>
-        <outline text="Careers Management"/>
-        <outline text="Media Library"/>
-        <outline text="SEO Management"/>
-        <outline text="Analytics"/>
-        <outline text="User Roles and Approval Workflow"/>
-      </outline>
+    <outline text="Home">
+      <outline text="Hero and primary call to action"/>
+      <outline text="Company snapshot"/>
+      <outline text="Featured capabilities"/>
+      <outline text="Featured projects"/>
+      <outline text="Latest content"/>
+      <outline text="Quick links"/>
+      <outline text="Language switcher EN and AR"/>
+    </outline>
+    <outline text="About">
+      <outline text="Company overview"/>
+      <outline text="Vision mission and values"/>
+      <outline text="History and milestones"/>
+      <outline text="Leadership and organization"/>
+      <outline text="Geographic presence"/>
+      <outline text="Group companies"/>
+      <outline text="Certifications and accreditations"/>
+      <outline text="Clients and partners"/>
+      <outline text="Downloads"/>
+    </outline>
+    <outline text="Capabilities">
+      <outline text="Superstructure"/>
+      <outline text="Infrastructure"/>
+      <outline text="Landscape"/>
+      <outline text="Industrial projects"/>
+      <outline text="Modular and prefab"/>
+    </outline>
+    <outline text="Green Maramer">
+      <outline text="Overview"/>
+      <outline text="Landscape projects"/>
+      <outline text="Irrigation systems"/>
+      <outline text="Nurseries"/>
+      <outline text="Saudi native plants"/>
+      <outline text="Landscape maintenance"/>
+      <outline text="Consultancy and supervision"/>
+    </outline>
+    <outline text="Projects">
+      <outline text="Projects listing"/>
+      <outline text="Project detail template"/>
+      <outline text="Project category filters"/>
+      <outline text="Superstructure projects"/>
+      <outline text="Infrastructure projects"/>
+      <outline text="Landscape projects"/>
+      <outline text="Industrial projects"/>
+      <outline text="Modular and prefab projects"/>
+      <outline text="Status filters for completed and ongoing work"/>
+    </outline>
+    <outline text="Sustainability">
+      <outline text="Sustainability overview"/>
+      <outline text="Saudi Green Initiative"/>
+      <outline text="Quality"/>
+      <outline text="Health and safety"/>
+      <outline text="Environmental management"/>
+      <outline text="Cross link to Green Maramer"/>
+    </outline>
+    <outline text="Media and Insights">
+      <outline text="Gallery"/>
+      <outline text="News and Updates"/>
+      <outline text="News article template"/>
+      <outline text="Media resources"/>
+    </outline>
+    <outline text="Careers">
+      <outline text="Life at Maramer"/>
+      <outline text="Open positions"/>
+      <outline text="Job detail"/>
+      <outline text="Apply"/>
+    </outline>
+    <outline text="Contact and Enquiries">
+      <outline text="Contact hub"/>
+      <outline text="Request a quote"/>
+      <outline text="Tender and procurement"/>
+      <outline text="General enquiries"/>
+      <outline text="Office locations"/>
+    </outline>
+    <outline text="Legal and Utility">
+      <outline text="Privacy notice"/>
+      <outline text="Terms of use"/>
+      <outline text="Cookie notice"/>
+      <outline text="Accessibility statement"/>
+      <outline text="HTML sitemap"/>
+    </outline>
   </body>
 </opml>

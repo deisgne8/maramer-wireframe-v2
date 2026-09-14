@@ -1,7 +1,7 @@
 const capabilities = [
   ['Superstructure', 'Multistory buildings, housing compounds, commercial complexes, sports stadiums, steel structures, warehouses, hotels and hospitals.', 'superstructure'],
   ['Infrastructure', 'Earthworks, soil improvement, underground utilities, pump and lift stations, electrical substations and transmission lines.', 'infrastructure'],
-  ['Landscape & Green Maramer', 'Football pitches, irrigation, plant supply, Saudi native plants, nurseries and landscape maintenance.', 'green-maramer'],
+  ['Landscape', 'Landscape construction, sports fields, planting and public-realm coordination.', 'landscape'],
   ['Industrial Projects', 'Pre-engineered buildings, plant erection and heavy steel fabrication.', 'industrial'],
   ['Modular & Prefab', 'Light-gauge steel solutions, prefabricated offices and camps.', 'modular-prefab']
 ];
@@ -62,81 +62,23 @@ const legalPage = (title, intro, sections) => `${pageHero('Legal / '+title,title
 
 const templates = {
   home: () => `
-    <section class="home-hero" aria-labelledby="hero-title">
-      <img class="hero-image" src="assets/projects/neom.webp" alt="Aerial view of Maramer's NEOM Base Economy Assets project" width="1206" height="552">
-      <div class="hero-shade"></div><div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-content">
-        <span class="eyebrow reveal">Building Saudi Arabia’s future</span>
-        <h1 id="hero-title"><span class="line"><span>Integrated construction.</span></span><span class="line"><span>Enduring impact.</span></span></h1>
-        <div class="hero-lower reveal"><p>Maramer delivers complex building, infrastructure, landscape, industrial and modular projects across the Kingdom.</p><div class="actions"><button class="button button-light" data-page="projects">Explore projects <span aria-hidden="true">↗</span></button><button class="button button-ghost" data-page="capabilities">Our capabilities</button></div></div>
-      </div>
-      <div class="hero-index" aria-hidden="true"><span>38 years</span><span>24°42′N / Saudi Arabia</span></div>
-      <a class="scroll-cue" href="#scale"><span>Scroll to explore</span><i></i></a>
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">Building Saudi Arabia's future</span><h1>Integrated construction. Enduring impact.</h1><p>Maramer delivers complex building, infrastructure, landscape, industrial and modular projects across the Kingdom.</p><div class="actions"><button class="button" data-page="projects">Explore projects</button><button class="button button-outline" data-page="capabilities">Our capabilities</button></div></div>
+      ${media('Hero project image / campaign video')}
     </section>
-
-    <section class="scale-story" id="scale" aria-labelledby="scale-title">
-      <div class="scale-intro reveal"><span class="eyebrow">The scale of Maramer</span><h2 id="scale-title">Built to mobilise.<br>Trusted to deliver.</h2><p>Nearly four decades of Saudi experience, backed by the people, plant and capital to execute complex work.</p></div>
-      <div class="scale-numbers">
-        <article class="scale-stat reveal"><span class="stat-kicker">Established</span><strong data-count="1988">1988</strong><p>Experience grounded in the Kingdom</p></article>
-        <article class="scale-stat reveal"><span class="stat-kicker">Capital</span><strong data-count="100" data-prefix="SAR " data-suffix="M">SAR 100M</strong><p>Saudi riyal capital</p></article>
-        <article class="scale-stat reveal"><span class="stat-kicker">People</span><strong data-count="2500" data-suffix="+">2,500+</strong><p>Workforce across disciplines</p></article>
-        <article class="scale-stat reveal"><span class="stat-kicker">Technical depth</span><strong data-count="150" data-suffix="+">150+</strong><p>Engineers</p></article>
-        <article class="scale-stat reveal"><span class="stat-kicker">Operational strength</span><strong data-count="3000" data-suffix="+">3,000+</strong><p>Equipment fleet</p></article>
-      </div>
+    <section class="section compact"><div class="stats"><div class="stat"><strong>1988</strong><span>Established</span></div><div class="stat"><strong>2,500+</strong><span>Workforce</span></div><div class="stat"><strong>150+</strong><span>Engineers</span></div><div class="stat"><strong>3,000+</strong><span>Equipment</span></div></div><p class="source-note">Source: Maramer Company Profile, August 2026.</p></section>
+    <section class="section">${sectionHead('Capabilities','One partner. Multiple disciplines.','Homepage cards direct visitors into capability landing and detail pages.')}
+      <div class="grid grid-3">${capabilities.map((c,i)=>`<article class="card"><span class="number">0${i+1}</span><h3>${c[0]}</h3><p>${c[1]}</p><button class="text-button card-link" data-page="${c[2]}">View capability →</button></article>`).join('')}</div>
     </section>
-
-    <section class="capability-story" aria-labelledby="capability-title">
-      <div class="capability-copy">
-        <div class="section-intro reveal"><span class="eyebrow">Integrated capability</span><h2 id="capability-title">One partner.<br>Multiple disciplines.</h2></div>
-        <div class="capability-list" role="list">
-          ${[
-            ['Superstructure','Buildings, commercial towers, sports, hospitality and institutional facilities.','maraken-tower.webp','superstructure'],
-            ['Infrastructure','Earthworks, utility networks, pumping facilities, substations and transmission lines.','qatif-water.webp','infrastructure'],
-            ['Landscape & Green Maramer','Native planting, irrigation, nurseries, sports pitches and long-term maintenance.','riyadh-landscape.webp','green-maramer'],
-            ['Industrial Projects','Pre-engineered buildings, plant erection and heavy steel fabrication.','industrial.webp','industrial'],
-            ['Modular & Prefab','Light-gauge steel systems, prefabricated offices, accommodation and camps.','neom.webp','modular-prefab']
-          ].map((c,i)=>`<button class="capability-item ${i===0?'active':''}" role="listitem" data-capability-image="assets/projects/${c[2]}" data-page="${c[3]}"><span>0${i+1}</span><span><strong>${c[0]}</strong><small>${c[1]}</small></span><i aria-hidden="true">↗</i></button>`).join('')}
-        </div>
-      </div>
-      <div class="capability-media reveal"><img id="capability-image" src="assets/projects/maraken-tower.webp" alt="Maraken Tower project representing Maramer superstructure capability" width="1206" height="948" loading="lazy"><div class="media-caption"><span id="capability-caption">Superstructure</span><span>Riyadh / KSA</span></div></div>
+    <section class="section">${sectionHead('Selected work','Featured projects','Project names, locations and programme dates are taken from the Maramer Company Profile 2026.')}
+      <div class="grid grid-3">${projects.slice(0,3).map((x,i)=>`<article class="card project-card">${media(`Project image ${i+1}`)}<div class="card-body"><span class="tag">${x.sector}</span><h3>${x.name}</h3><p>${x.location} · ${x.status}</p><button class="text-button card-link" data-page="project-detail">View project →</button></div></article>`).join('')}</div>
     </section>
-
-    <section class="projects-story" aria-labelledby="projects-title">
-      <div class="projects-heading reveal"><span class="eyebrow">Selected work</span><h2 id="projects-title">Proof, built at scale.</h2><p>Across buildings, culture, utilities, landscape and sport, every project adds another layer to Maramer’s delivery record.</p></div>
-      <div class="project-editorial">
-        ${[
-          ['NEOM Base Economy Assets','Shigri, Duba & Haql','Superstructure','Completed · 2024','neom.webp'],
-          ['Maraken Tower','Riyadh','Superstructure','In progress · 2025–2027','maraken-tower.webp'],
-          ['Dammam Museum','Dammam','Culture / Superstructure','Completed · 2025','dammam-museum.webp'],
-          ['King Salman Science Oasis','Riyadh','Institutional / Superstructure','Completed · 2021','science-oasis.webp'],
-          ['Water Quality Improvement Project','Qatif','Infrastructure','Completed · 2025','qatif-water.webp'],
-          ['Riyadh Roads Entrances','Riyadh','Landscape','Completed · 2025','riyadh-landscape.webp'],
-          ['Elite Sports Center','Riyadh','Sports facilities','In progress · 2025–2026','sports.webp']
-        ].map((p,i)=>`<article class="project-feature reveal"><button class="project-image" data-page="project-detail" aria-label="View ${p[0]} project"><img src="assets/projects/${p[4]}" alt="${p[0]} project photography" width="1206" height="${p[4]==='maraken-tower.webp'||p[4]==='sports.webp'?'948':'552'}" loading="lazy"></button><div class="project-detail"><span class="project-no">0${i+1}</span><div><p>${p[2]} · ${p[1]}</p><h3>${p[0]}</h3><span>${p[3]}</span></div><button class="circle-link" data-page="project-detail" aria-label="View ${p[0]}">↗</button></div></article>`).join('')}
-      </div>
-      <button class="text-link reveal" data-page="projects">View the full project portfolio <span>↗</span></button>
-    </section>
-
-    <section class="presence-story" aria-labelledby="presence-title">
-      <div class="presence-copy reveal"><span class="eyebrow">Kingdom-wide presence</span><h2 id="presence-title">National reach.<br>Local knowledge.</h2><p>Headquartered in Riyadh, with branches in Dammam, Jeddah and Tabuk—positioning teams and resources closer to opportunity.</p><button class="text-link light" data-page="presence">Explore our presence <span>↗</span></button></div>
-      <div class="saudi-map reveal" aria-label="Maramer locations in Saudi Arabia">
-        <svg viewBox="0 0 640 620" role="img" aria-label="Simplified map of Saudi Arabia with Maramer office locations"><path class="map-shape" d="M103 132 176 80l93 22 45-50 81 45 78-20 51 91-14 84 58 103-52 52-31 98-112 46-79-35-65 32-79-71-5-86-46-74 35-80-11-105Z"/><path class="map-route" d="M298 282 C240 245 190 205 165 151 M298 282 C374 258 438 269 484 309 M298 282 C246 354 205 415 172 472"/><g class="map-point capital"><circle cx="298" cy="282" r="8"/><circle cx="298" cy="282" r="18"/><text x="320" y="277">Riyadh</text><text x="320" y="296">Head office</text></g><g class="map-point"><circle cx="484" cy="309" r="7"/><text x="500" y="304">Dammam</text></g><g class="map-point"><circle cx="172" cy="472" r="7"/><text x="190" y="478">Jeddah</text></g><g class="map-point"><circle cx="165" cy="151" r="7"/><text x="182" y="147">Tabuk</text></g></svg>
-        <div class="map-coordinate">24.7136° N<br>46.6753° E</div>
-      </div>
-    </section>
-
-    <section class="green-story" aria-labelledby="green-title">
-      <div class="green-image reveal"><img src="assets/projects/green-maramer.webp" alt="Landscape work delivered by Green Maramer" width="1206" height="552" loading="lazy"></div>
-      <div class="green-copy reveal"><span class="eyebrow">Green Maramer</span><h2 id="green-title">Where infrastructure becomes living landscape.</h2><p>Specialist teams integrate native planting, irrigation, nurseries, sports pitches and long-term care into resilient Saudi places.</p><div class="green-services"><span>Landscape construction</span><span>Native plants & nurseries</span><span>Irrigation systems</span><span>Sports pitches</span></div><button class="button button-dark" data-page="green-maramer">Explore Green Maramer <span>↗</span></button></div>
-    </section>
-
-    <section class="trust-story" aria-labelledby="trust-title">
-      <div class="trust-heading reveal"><span class="eyebrow">Trusted to deliver</span><h2 id="trust-title">The standards behind the scale.</h2><p>Maramer’s delivery platform is supported by corporate classification and management-system credentials. Public certificate details remain subject to client confirmation.</p></div>
-      <div class="credential-row reveal" aria-label="Credentials"><span>Class-A contractor</span><span>Quality management</span><span>Health & safety</span><span>Environmental management</span><span>Information security</span></div>
-      <div class="client-marquee" aria-label="Selected clients"><div class="client-track"><span>NEOM</span><span>Ministry of Defence</span><span>Royal Commission for Riyadh City</span><span>Diriyah Company</span><span>National Water Company</span><span>Ministry of Sport</span><span>Ministry of Culture</span><span>Green Riyadh</span><span aria-hidden="true">NEOM</span><span aria-hidden="true">Ministry of Defence</span><span aria-hidden="true">Royal Commission for Riyadh City</span></div></div>
-    </section>
-
-    <section class="final-cta" aria-labelledby="cta-title"><div class="reveal"><span class="eyebrow">Start a conversation</span><h2 id="cta-title">Let’s build what<br>comes next.</h2></div><div class="cta-actions reveal"><button class="button button-light" data-page="request-quote">Discuss a project <span>↗</span></button><button class="button button-ghost" data-page="tender-procurement">Tender & procurement enquiry</button></div></section>`,
+    <section class="section">${sectionHead('Why Maramer','Delivery confidence at every stage','Facts consolidated from the current Maramer website and the August 2026 company profile.')}<div class="grid grid-4">${[['Class-A','Saudi contracting company'],['Multidisciplinary','Infrastructure, superstructure, landscape, industrial and modular services'],['Resourceful','2,500+ workforce, 150+ engineers and 3,000+ equipment'],['Kingdom-wide','Head office in Riyadh with branches in Dammam, Jeddah and Tabuk']].map((x,i)=>`<article class="card"><span class="number">0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}.</p></article>`).join('')}</div></section>
+    ${deliveryProcess()}
+    <section class="section split"><div>${media('Green Maramer feature image')}</div><div><span class="eyebrow">Green Maramer</span><h2>Building responsibly, growing locally.</h2><p>Explore Maramer’s dedicated landscape platform for irrigation, nurseries, native plants and long-term maintenance.</p><ul class="list-check"><li>Native plant programmes</li><li>Efficient irrigation systems</li><li>Landscape construction and aftercare</li></ul><button class="button button-outline" data-page="green-maramer">Explore Green Maramer</button></div></section>
+    ${clientStrip()}
+    ${quote()}
+    <section class="section">${sectionHead('Latest','News & updates')}<div class="grid grid-3">${newsItems.slice(0,3).map(x=>`<article class="card">${media('News thumbnail')}<span class="tag">${x.type}</span><h3>${x.title}</h3><p>${x.date} · 3 min read</p><a class="card-link" href="#media" data-page="media">Read article →</a></article>`).join('')}</div></section>${newsletter()}${cta()}`,
 
   capabilities: () => `${pageHero('Capabilities','Built to deliver at every scale.','Explore Maramer’s integrated construction capabilities, specialist teams and delivery strengths.')}
     <section class="section">${sectionHead('Capability families','Five connected disciplines','Each card opens a reusable capability-detail template with services, proof points and related projects.')}
@@ -218,7 +160,7 @@ const templates = {
     ${faq([['How do I apply?','Open a vacancy, review the role requirements and submit the online application with your CV.'],['Can I submit a general application?','The final site may include a talent-community form if Maramer’s recruitment workflow supports unsolicited applications.'],['How will my data be used?','The application form should link to a candidate privacy notice covering purpose, retention and applicant rights.']])}
     <section class="section compact"><div class="note">i &nbsp; Vacancy data is illustrative. Job detail pages require responsibilities, requirements, location, application form, CV upload and consent.</div></section>${cta()}`,
 
-  contact: () => `${pageHero('Contact','How can we help?','Choose the enquiry type so your message reaches the right Maramer team.')}
+  contact: () => `${pageHero('Contact & Enquiries','How can we help?','Choose the enquiry type so your message reaches the right Maramer team. Legal and utility information is kept separately in the footer.')}
     <section class="section"><div class="grid grid-3"><article class="card"><span class="number">01</span><h3>Request a quote</h3><p>New project and commercial enquiries.</p><button class="text-button card-link" data-page="request-quote">Start enquiry →</button></article><article class="card"><span class="number">02</span><h3>Tender & procurement</h3><p>Supplier, tender and prequalification enquiries.</p><button class="text-button card-link" data-page="tender-procurement">Start enquiry →</button></article><article class="card"><span class="number">03</span><h3>General enquiry</h3><p>Corporate and other enquiries.</p><button class="text-button card-link" data-page="general-enquiries">Start enquiry →</button></article></div></section>
     <section class="section split"><form aria-label="Enquiry form"><span class="eyebrow">Enquiry form</span><h2>Send us a message</h2><div class="form-grid"><label class="form-group"><span class="form-label">Full name</span><input class="form-control" placeholder="e.g. Ahmed Al Saud"></label><label class="form-group"><span class="form-label">Work email</span><input class="form-control" type="email" placeholder="name@company.com"></label><label class="form-group"><span class="form-label">Company</span><input class="form-control" placeholder="Company name"></label><label class="form-group"><span class="form-label">Telephone</span><input class="form-control" placeholder="+966"></label><label class="form-group"><span class="form-label">Enquiry type</span><select class="form-control"><option>Request a quote</option><option>Tender & procurement</option><option>General enquiry</option><option>Media enquiry</option><option>Career enquiry</option></select></label><label class="form-group"><span class="form-label">Project location</span><select class="form-control"><option>Select region</option><option>Riyadh</option><option>Eastern Province</option><option>Western Province</option><option>Northern Region</option></select></label><label class="form-group full"><span class="form-label">Message</span><textarea class="form-control" placeholder="Tell us about your requirement"></textarea></label><label class="form-group full"><span><input type="checkbox"> I agree to the privacy notice and consent to Maramer processing this enquiry.</span></label><div class="form-group full"><button class="button" type="button">Submit enquiry</button></div></div><p class="note">i &nbsp; CRM integration, spam protection, consent and success-state required.</p></form><div><span class="eyebrow">Head office</span><h2>Riyadh</h2><div class="office-list"><div class="office"><strong>Postal address</strong><span>PO Box 57644, Riyadh 11584, Saudi Arabia</span></div><div class="office"><strong>Telephone</strong><span>+966 11 491 0999</span></div><div class="office"><strong>Fax</strong><span>+966 11 493 1029</span></div><div class="office"><strong>Email</strong><span>info@maramer.sa</span></div></div></div></section>
     <section class="section split"><div>${media('Interactive office map')}</div><div><span class="eyebrow">Regional presence</span><h2>Closer to every project.</h2><div class="office-list">${[['Riyadh','Head office and Central Region'],['Dammam','Eastern Region operations'],['Jeddah','Western Region operations'],['Tabuk','Northern Region project support']].map(x=>`<div class="office"><strong>${x[0]}</strong><span>${x[1]} · Address and map link to be confirmed</span></div>`).join('')}</div></div></section>
@@ -245,27 +187,20 @@ const templates = {
     ['Cookie register','The final page should list provider, purpose, duration and category for each active cookie.']
   ]),
 
-  sitemap: () => `${pageHero('Sitemap','HTML Sitemap','Every public destination in the interactive website prototype.')}
+  sitemap: () => `${pageHero('Sitemap','HTML Sitemap','Every public destination in the interactive website prototype. Arabic mirrors this structure page for page and is not a separate branch.')}
+    <section class="section compact"><div class="note"><strong>Information architecture decisions:</strong> Green Maramer is one dedicated section; Landscape remains a capability. Project categories intentionally reuse the five capability labels as shared filters. CMS screens and delivery phases are documented in the technical scope, not this public sitemap.</div></section>
     <section class="section"><div class="sitemap-tree">${[
       ['Home',[['Home','home']]],
-      ['Capabilities',[['Overview','capabilities'],['Superstructure','superstructure'],['Infrastructure','infrastructure'],['Industrial Projects','industrial'],['Modular & Prefab','modular-prefab']]],
-      ['Specialist Services',Object.entries(serviceRoutes).map(([label,slug])=>[label,slug])],
-      ['Green Maramer',[['Overview','green-maramer'],['Landscape Projects','landscape-projects'],['Nurseries & Native Plants','nurseries'],['Irrigation Systems','irrigation'],['Landscape Maintenance','landscape-maintenance']]],
-      ['Projects',[['All Projects','projects'],['Project Detail','project-detail'],['Ongoing Projects','ongoing-projects'],['Completed Projects','completed-projects'],['Superstructure Projects','category-superstructure'],['Infrastructure Projects','category-infrastructure'],['Landscape Projects','category-landscape'],['Industrial Projects','category-industrial'],['Modular & Prefab Projects','category-modular']]],
+      ['Capabilities',[['Overview','capabilities'],['Superstructure','superstructure'],['Infrastructure','infrastructure'],['Landscape','landscape'],['Industrial Projects','industrial'],['Modular & Prefab','modular-prefab']]],
+      ['Green Maramer',[['Overview','green-maramer'],['Landscape Projects','landscape-projects'],['Nurseries & Native Plants','nurseries'],['Irrigation Systems','irrigation'],['Landscape Maintenance','landscape-maintenance'],['Consultancy & Supervision','landscape-consultancy']]],
+      ['Projects · shared capability filters',[['All Projects','projects'],['Project Detail','project-detail'],['Ongoing Projects','ongoing-projects'],['Completed Projects','completed-projects'],['Superstructure Projects','category-superstructure'],['Infrastructure Projects','category-infrastructure'],['Landscape Projects','category-landscape'],['Industrial Projects','category-industrial'],['Modular & Prefab Projects','category-modular']]],
       ['Sustainability',[['Overview','sustainability'],['Saudi Green Initiative','saudi-green-initiative'],['Quality','quality'],['Health & Safety','health-safety'],['Environmental Management','environment']]],
       ['About',[['Overview','about'],['Company Overview','company-overview'],['Vision, Mission & Values','vision-values'],['Vision','vision'],['Mission','mission'],['Core Values','core-values'],['History & Milestones','history'],['Leadership','leadership'],['Geographic Presence','presence'],['Group Companies','group-companies'],['Certifications','certifications'],['Clients & Partners','clients-partners'],['Downloads','downloads']]],
       ['Media & Insights',[['Overview','media'],['News & Updates','news'],['Article Detail','article'],['Gallery','gallery'],['Media Resources','media-resources']]],
       ['Careers',[['Overview','careers'],['Life at Maramer','life-at-maramer'],['Open Positions','open-positions'],['Job Detail','job-detail'],['Apply','apply']]],
-      ['Contact',[['Contact Hub','contact'],['Request a Quote','request-quote'],['Tender & Procurement','tender-procurement'],['General Enquiries','general-enquiries'],['Office Locations','offices']]],
+      ['Contact & Enquiries',[['Contact Hub','contact'],['Request a Quote','request-quote'],['Tender & Procurement','tender-procurement'],['General Enquiries','general-enquiries'],['Office Locations','offices']]],
       ['Legal & Utility',[['Privacy Notice','privacy'],['Terms of Use','terms'],['Cookie Notice','cookies'],['Accessibility','accessibility'],['HTML Sitemap','sitemap']]]
-    ].map(g=>`<div class="sitemap-group"><h3>${g[0]}</h3><ul>${g[1].map(i=>`<li><button class="sitemap-link" data-page="${i[1]}">${i[0]}</button></li>`).join('')}</ul></div>`).join('')}</div></section>`,
-
-  admin: () => `${pageHero('CMS','Admin Panel — CMS Concept','A role-based content workspace supporting the public website and bilingual publishing workflow.')}
-    <section class="section compact"><div class="stats"><div class="stat"><strong>24</strong><span>Draft items</span></div><div class="stat"><strong>8</strong><span>Awaiting approval</span></div><div class="stat"><strong>3</strong><span>Scheduled</span></div><div class="stat"><strong>2</strong><span>Translation gaps</span></div></div></section>
-    <section class="section">${sectionHead('Content operations','CMS modules','Conceptual only — platform selection and permissions require technical discovery.')}<div class="grid grid-3">${[['Multilingual content','Page content and equivalent EN/AR relationships'],['Projects','Structured project records, categories and galleries'],['Careers','Vacancies, applications and status'],['Media library','Images, documents, video and metadata'],['SEO management','Titles, descriptions, canonicals and redirects'],['Analytics','Core traffic and conversion reporting'],['Users & roles','Role-based access and approvals'],['Publishing workflow','Draft, review, approve, schedule and archive'],['Forms','Enquiry routing, consent and exports']].map((x,i)=>`<article class="card"><span class="number">0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}.</p></article>`).join('')}</div></section>
-    <section class="section split"><div><span class="eyebrow">Workflow</span><h2>Controlled bilingual publishing</h2><ol class="timeline"><li><strong>Draft</strong><span>Editor prepares English content.</span></li><li><strong>Translate</strong><span>Arabic equivalent is linked and reviewed.</span></li><li><strong>Approve</strong><span>Authorized reviewer signs off.</span></li><li><strong>Publish</strong><span>Content is scheduled with audit history.</span></li></ol></div>${media('CMS dashboard / content preview')}</section>
-    <section class="section">${sectionHead('Recent activity','Content requiring attention')}<div class="grid">${[['NEOM Shigri project','Project · English','Awaiting Arabic'],['Graduate intake 2026','Career · English + Arabic','Awaiting approval'],['ISO 14001 certificate','Document','Expiry review'],['Green Maramer update','News · English','Draft']].map(x=>`<article class="card admin-row"><strong>${x[0]}</strong><span>${x[1]}</span><span class="tag">${x[2]}</span></article>`).join('')}</div></section>
-    <section class="section">${sectionHead('Platform connections','Integrations to define')}<div class="grid grid-4">${[['CRM','Enquiry routing and lead status'],['Analytics','Events, conversions and dashboards'],['Maps','Office locations and directions'],['Recruitment','Vacancy and candidate workflow']].map((x,i)=>`<article class="card"><span class="number">0${i+1}</span><h3>${x[0]}</h3><p>${x[1]}.</p></article>`).join('')}</div></section>`
+    ].map(g=>`<div class="sitemap-group"><h3>${g[0]}</h3><ul>${g[1].map(i=>`<li><button class="sitemap-link" data-page="${i[1]}">${i[0]}</button></li>`).join('')}</ul></div>`).join('')}</div></section>`
 };
 
 // Inner-page factories keep the prototype consistent while giving every sitemap
@@ -301,19 +236,21 @@ const projectListing = (status) => `${pageHero(`Projects / ${status}`,`${status}
 Object.assign(templates, {
   superstructure: () => servicePage({crumb:'Capabilities / Superstructure',title:'Superstructure',intro:'Integrated delivery across buildings, housing, commercial, hospitality, healthcare, sports and specialist structures.',proof:'Structures that perform for the long term.',services:['Multistory buildings','Housing compounds','Commercial complexes','Strip malls and exhibition centers','Indoor and outdoor sports stadiums','Steel structures and warehouses','Hotels','Hospitals']}),
   infrastructure: () => templates['capability-detail'](),
+  landscape: () => servicePage({crumb:'Capabilities / Landscape',title:'Landscape',intro:'Landscape construction delivered as an integrated project capability, with clear interfaces to Maramer’s wider civil and building works.',proof:'Landscape delivery coordinated with the whole project.',services:['Landscape construction','Sports fields','Planting and softscape','Public realm coordination']}),
   industrial: () => servicePage({crumb:'Capabilities / Industrial Projects',title:'Industrial Projects',intro:'Coordinated civil, structural and installation works for demanding industrial environments.',proof:'Industrial delivery with rigorous controls.',services:['Pre-engineered buildings','Plant erection','Steel fabrication','Industrial civil works']}),
   'modular-prefab': () => servicePage({crumb:'Capabilities / Modular & Prefab',title:'Modular & Prefab',intro:'Light-gauge steel and prefabricated solutions for operational and workforce needs.',proof:'Faster deployment without compromising control.',services:['Light-gauge steel solutions','Prefabricated offices','Camps']}),
 
   'green-maramer': () => `${pageHero('Green Maramer','Green Maramer','A leading landscaping, irrigation and plant-nursery business with extensive understanding of Saudi native plants.')}
     <section class="section split">${media('Green Maramer hero landscape')}<div><span class="eyebrow">Introduction</span><h2>Experience in construction, infrastructure and landscape.</h2><p>Green Maramer draws on more than 30 years of construction and infrastructure experience and a highly qualified team with more than 40 years of local and international landscaping expertise.</p><p>Its published mission places the Saudi Green Initiative’s targets at the core of helping advance the Kingdom’s green transformation.</p><div class="actions"><button class="button" data-page="landscape-projects">Explore projects</button><button class="button button-outline" data-page="nurseries">Visit nurseries</button></div><p class="source-note">Source: Green Maramer page on maramer.sa.</p></div></section>
-    <section class="section">${sectionHead('Specialist services','From nursery to long-term care')}<div class="grid grid-4">${[['Landscape projects','landscape-projects'],['Nurseries & native plants','nurseries'],['Irrigation systems','irrigation'],['Landscape maintenance','landscape-maintenance']].map((x,i)=>`<article class="card"><span class="number">0${i+1}</span><h3>${x[0]}</h3><p>Specialist teams, materials, installation controls and measurable aftercare.</p><button class="text-button card-link" data-page="${x[1]}">Explore service →</button></article>`).join('')}</div></section>
-    <section class="section compact"><div class="stats"><div class="stat"><strong>4</strong><span>Connected service lines</span></div><div class="stat"><strong>KSA</strong><span>Climate-led solutions</span></div><div class="stat"><strong>Native</strong><span>Plant selection focus</span></div><div class="stat"><strong>Lifecycle</strong><span>Maintenance planning</span></div></div></section>
+    <section class="section">${sectionHead('Specialist services','From nursery to long-term care')}<div class="grid grid-4">${[['Landscape projects','landscape-projects'],['Nurseries & native plants','nurseries'],['Irrigation systems','irrigation'],['Landscape maintenance','landscape-maintenance'],['Consultancy & supervision','landscape-consultancy']].map((x,i)=>`<article class="card"><span class="number">0${i+1}</span><h3>${x[0]}</h3><p>Specialist teams, materials, installation controls and measurable aftercare.</p><button class="text-button card-link" data-page="${x[1]}">Explore service →</button></article>`).join('')}</div></section>
+    <section class="section compact"><div class="stats"><div class="stat"><strong>5</strong><span>Connected service lines</span></div><div class="stat"><strong>KSA</strong><span>Climate-led solutions</span></div><div class="stat"><strong>Native</strong><span>Plant selection focus</span></div><div class="stat"><strong>Lifecycle</strong><span>Maintenance planning</span></div></div></section>
     <section class="section split"><div><span class="eyebrow">Saudi Green Initiative</span><h2>Landscape delivery aligned with national ambition.</h2><p>Feature approved evidence on native planting, water efficiency, biodiversity and greener public spaces.</p><button class="button button-outline" data-page="saudi-green-initiative">Read our approach</button></div>${media('Native plants and public realm')}</section>
     ${deliveryProcess()}${cta()}`,
   'landscape-projects': () => servicePage({crumb:'Green Maramer / Landscape Projects',title:'Landscape Projects',intro:'Hardscape and softscape delivery for public realm, roads, communities and major developments.',proof:'Public spaces made resilient and welcoming.',services:['Hardscape construction','Softscape installation','Public realm interfaces','Landscape establishment'],parent:'green-maramer'}),
   nurseries: () => servicePage({crumb:'Green Maramer / Nurseries',title:'Nurseries & Native Plants',intro:'Plant sourcing, propagation and acclimatisation selected for Saudi landscapes and project programmes.',proof:'The right plants, ready for the right place.',services:['Native plant propagation','Project plant supply','Acclimatisation','Quality and biosecurity'],parent:'green-maramer'}),
   irrigation: () => servicePage({crumb:'Green Maramer / Irrigation',title:'Irrigation Systems',intro:'Water-conscious irrigation networks designed, installed and commissioned for reliable landscape performance.',proof:'Efficient water delivery by design.',services:['Network design coordination','Pumping and controls','Drip and spray systems','Testing and commissioning'],parent:'green-maramer'}),
   'landscape-maintenance': () => servicePage({crumb:'Green Maramer / Maintenance',title:'Landscape Maintenance',intro:'Planned horticultural care, irrigation monitoring and asset upkeep that protect landscape value.',proof:'Landscape quality sustained after handover.',services:['Horticultural care','Irrigation monitoring','Seasonal programmes','Performance reporting'],parent:'green-maramer'}),
+  'landscape-consultancy': () => corporatePage({crumb:'Green Maramer / Consultancy & Supervision',title:'Consultancy & Supervision',intro:'Specialist landscape advice and delivery oversight from early planning through establishment and aftercare.',heading:'Local knowledge applied throughout the landscape lifecycle.',points:['Site and climate review','Planting and irrigation coordination','Technical submittal review','Installation supervision','Establishment and maintenance planning'],mediaLabel:'Landscape consultancy team'}),
 
   'ongoing-projects': () => projectListing('Ongoing'),
   'completed-projects': () => projectListing('Completed'),
@@ -387,10 +324,9 @@ const device = document.querySelector('#device-frame');
 function setPage(id, updateHash = true) {
   if (!templates[id]) id = 'home';
   main.innerHTML = templates[id]();
-  document.body.classList.toggle('is-home', id === 'home');
   const parentGroups = {
-    capabilities: ['capability-detail','superstructure','infrastructure','industrial','modular-prefab',...Object.values(serviceRoutes).filter(slug=>!greenServiceSlugs.includes(slug))],
-    'green-maramer': ['landscape-projects','nurseries','irrigation','landscape-maintenance',...greenServiceSlugs],
+    capabilities: ['capability-detail','superstructure','infrastructure','landscape','industrial','modular-prefab',...Object.values(serviceRoutes).filter(slug=>!greenServiceSlugs.includes(slug))],
+    'green-maramer': ['landscape-projects','nurseries','irrigation','landscape-maintenance','landscape-consultancy',...greenServiceSlugs],
     projects: ['project-detail','ongoing-projects','completed-projects','category-superstructure','category-infrastructure','category-landscape','category-industrial','category-modular'],
     sustainability: ['saudi-green-initiative','quality','health-safety','environment'],
     about: ['company-overview','vision-values','vision','mission','core-values','history','leadership','presence','group-companies','certifications','clients-partners','downloads'],
@@ -404,12 +340,10 @@ function setPage(id, updateHash = true) {
     el.classList.toggle('active', el.dataset.page === id || (isPrimary && el.dataset.page === parentPage));
   });
   if (updateHash) history.replaceState(null, '', `#${id}`);
-  window.scrollTo({ top: 0, left: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
   document.querySelector('#site-links').classList.remove('open');
   document.querySelector('#mobile-menu').setAttribute('aria-expanded', 'false');
-  document.body.classList.remove('menu-open');
   bindPageLinks();
-  requestAnimationFrame(initPageInteractions);
 }
 
 function bindPageLinks() {
@@ -420,94 +354,15 @@ function bindPageLinks() {
 
 document.querySelector('#mobile-menu').addEventListener('click', e => {
   document.querySelector('#site-links').classList.toggle('open');
-  const isOpen = document.querySelector('#site-links').classList.contains('open');
-  e.currentTarget.setAttribute('aria-expanded', String(isOpen));
-  document.body.classList.toggle('menu-open', isOpen);
-});
-
-document.querySelector('.menu-close').addEventListener('click', () => {
-  document.querySelector('#site-links').classList.remove('open');
-  document.querySelector('#mobile-menu').setAttribute('aria-expanded', 'false');
-  document.body.classList.remove('menu-open');
+  e.currentTarget.setAttribute('aria-expanded', String(document.querySelector('#site-links').classList.contains('open')));
 });
 
 document.querySelector('#language-toggle').addEventListener('click', e => {
   device.classList.toggle('rtl');
-  e.currentTarget.textContent = device.classList.contains('rtl') ? 'English' : 'العربية';
-  document.documentElement.dir = device.classList.contains('rtl') ? 'rtl' : 'ltr';
+  const isArabic = device.classList.contains('rtl');
+  e.currentTarget.textContent = isArabic ? 'English' : 'العربية';
+  e.currentTarget.setAttribute('aria-label', isArabic ? 'Switch to the mirrored English version of this page' : 'Switch to the mirrored Arabic version of this page');
 });
-
-document.querySelector('#footer-language-toggle').addEventListener('click', () => {
-  document.querySelector('#language-toggle').click();
-  document.querySelector('#footer-language-toggle').textContent = device.classList.contains('rtl') ? 'English' : 'العربية';
-});
-
-const header = document.querySelector('#site-header');
-function updateHeader() { header.classList.toggle('scrolled', window.scrollY > 24); }
-window.addEventListener('scroll', updateHeader, { passive: true });
-updateHeader();
-
-function initPageInteractions() {
-  updateHeader();
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealItems = document.querySelectorAll('.reveal');
-  if (reduceMotion) {
-    revealItems.forEach(item => item.classList.add('in-view'));
-  } else {
-    const revealObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: .12, rootMargin: '0px 0px -7% 0px' });
-    revealItems.forEach(item => revealObserver.observe(item));
-  }
-
-  document.querySelectorAll('[data-count]').forEach(counter => {
-    const finalValue = Number(counter.dataset.count);
-    const prefix = counter.dataset.prefix || '';
-    const suffix = counter.dataset.suffix || '';
-    if (reduceMotion || finalValue === 1988) return;
-    const counterObserver = new IntersectionObserver(entries => {
-      if (!entries[0].isIntersecting) return;
-      const started = performance.now();
-      const duration = 1200;
-      const tick = now => {
-        const progress = Math.min((now - started) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        counter.textContent = `${prefix}${Math.round(finalValue * eased).toLocaleString('en-US')}${suffix}`;
-        if (progress < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-      counterObserver.disconnect();
-    }, { threshold: .7 });
-    counterObserver.observe(counter);
-  });
-
-  const capabilityImage = document.querySelector('#capability-image');
-  const capabilityCaption = document.querySelector('#capability-caption');
-  const capabilityMedia = document.querySelector('.capability-media');
-  document.querySelectorAll('.capability-item').forEach(item => {
-    const activate = () => {
-      if (!capabilityImage || item.classList.contains('active')) return;
-      document.querySelectorAll('.capability-item').forEach(other => other.classList.remove('active'));
-      item.classList.add('active');
-      capabilityMedia.classList.add('changing');
-      const nextImage = new Image();
-      nextImage.onload = () => {
-        capabilityImage.src = item.dataset.capabilityImage;
-        capabilityImage.alt = `${item.querySelector('strong').textContent} project photography`;
-        capabilityCaption.textContent = item.querySelector('strong').textContent;
-        requestAnimationFrame(() => capabilityMedia.classList.remove('changing'));
-      };
-      nextImage.src = item.dataset.capabilityImage;
-    };
-    item.addEventListener('pointerenter', activate);
-    item.addEventListener('focus', activate);
-  });
-}
 
 window.addEventListener('hashchange', () => setPage(location.hash.slice(1) || 'home', false));
 setPage(location.hash.slice(1) || 'home', false);
